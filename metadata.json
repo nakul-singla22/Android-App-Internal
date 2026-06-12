@@ -1,0 +1,6 @@
+{
+  "name": "Cash Box Tracker",
+  "description": "A fully offline cash register and deposit tracker to manage cash box entries. Tracks deposits, withdrawals, and shows running balance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
